@@ -4,6 +4,10 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&color=F59E0B&center=true&vCenter=true&width=820&lines=%24+whoami+%E2%86%92+Shadow+%7C+Website+Designer+%26+Developer;%24+skills+%E2%86%92+HTML+%7C+CSS+%7C+JavaScript+%7C+GitHub;%24+cat+open-to.txt+%E2%86%92+Website+projects+%7C+Pakistan+%26+International" alt="Typing intro" />
 
+![Role](https://img.shields.io/badge/Website%20Designer%20%26%20Developer-F59E0B?style=flat-square&labelColor=0B0F19)
+![Location](https://img.shields.io/badge/Pakistan-F59E0B?style=flat-square&labelColor=0B0F19)
+![Open to work](https://img.shields.io/badge/Open%20to%20Freelance%20Work-F59E0B?style=flat-square&labelColor=0B0F19)
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-F59E0B?style=for-the-badge&logo=github&logoColor=111827&labelColor=0B0F19)](https://princeoye456.github.io/My-first-repoatery/)
 [![GitHub](https://img.shields.io/badge/GitHub-Princeoye456-F59E0B?style=for-the-badge&logo=github&logoColor=111827&labelColor=0B0F19)](https://github.com/Princeoye456)
 [![Pakistan](https://img.shields.io/badge/Pakistan-%26%20International-F59E0B?style=for-the-badge&labelColor=0B0F19)](https://princeoye456.github.io/My-first-repoatery/#pricing)
@@ -33,6 +37,28 @@ OPEN_TO  =  Website projects and freelance work
 <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark" alt="Tech stack" />
 
 </div>
+
+## `> cat specialties.txt`
+
+<div align="center">
+
+![Small Business](https://img.shields.io/badge/Small%20Business%20Websites-F59E0B?style=for-the-badge&logoColor=111827&labelColor=0B0F19)
+![Landing Pages](https://img.shields.io/badge/Landing%20Pages-F59E0B?style=for-the-badge&logoColor=111827&labelColor=0B0F19)
+![Online Stores](https://img.shields.io/badge/Online%20Stores-F59E0B?style=for-the-badge&logoColor=111827&labelColor=0B0F19)
+![Mobile First](https://img.shields.io/badge/Mobile--First%20Design-F59E0B?style=for-the-badge&logoColor=111827&labelColor=0B0F19)
+![Premium Themes](https://img.shields.io/badge/Premium%20Dark%20Themes-F59E0B?style=for-the-badge&logoColor=111827&labelColor=0B0F19)
+
+</div>
+
+## `> cat expertise.md`
+
+| Domain | Proficiency | Details |
+| :-- | :-- | :-- |
+| **Small Business Websites** | Building & shipping | Menu, prices, location, WhatsApp/contact buttons |
+| **Landing Pages** | Building & shipping | Pricing plans, FAQ, signup forms, clear call to action |
+| **Online Stores** | Demo to live | Products, filters, cart, checkout / COD flow, orders |
+| **Responsive Design** | Mobile-first | Every site designed for phone first |
+| **GitHub Pages** | Live deployments | Portfolio and demos published and updated via GitHub |
 
 ## `> ls /projects`
 
@@ -88,6 +114,19 @@ A focused landing page for a 30-day English speaking course, with pricing plans,
 
 </details>
 
+## `> cat achievements.md`
+
+<div align="center">
+
+| Achievement | Detail |
+| :-- | :-- |
+| 🦁 **Portfolio live** | Professional portfolio published on GitHub Pages |
+| 🛍️ **3 demo websites** | Bakery, premium online store, landing page — all live |
+| 💰 **Packages launched** | Basic / Standard / Premium starter pricing after market research |
+| 📊 **Freelancing dashboard** | Personal dashboard tracking progress, tasks, clients and earnings |
+
+</div>
+
 ## `> cat services.txt`
 
 | Service | What you get | Starter price (PK) |
@@ -107,7 +146,17 @@ International pricing available on request. Domain and hosting are paid by the c
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Princeoye456&bg_color=0B0F19&color=F59E0B&line=F59E0B&point=FBBF24&area=true&hide_border=true" width="100%" alt="Activity graph" />
 
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Princeoye456&layout=compact&hide_border=true&title_color=F59E0B&text_color=E8ECF4&bg_color=0B0F19" alt="Top languages" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=Princeoye456&theme=matrix&no-frame=true&column=7" width="100%" alt="GitHub trophies" />
+
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Princeoye456&theme=2077" width="100%" alt="Profile summary" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Princeoye456&theme=2077" alt="Repos per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Princeoye456&theme=2077" alt="Most commit language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Princeoye456&theme=2077" alt="Summary stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Princeoye456&theme=2077&utcOffset=5" alt="Productive time" />
+
+<img src="https://raw.githubusercontent.com/Princeoye456/Princeoye456/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake" />
 
 </div>
 
