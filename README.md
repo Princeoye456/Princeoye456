@@ -13,6 +13,8 @@
 [![Pakistan](https://img.shields.io/badge/Pakistan-%26%20International-F59E0B?style=for-the-badge&labelColor=0B0F19)](https://princeoye456.github.io/My-first-repoatery/#pricing)
 
 <img src="https://komarev.com/ghpvc/?username=Princeoye456&label=Profile%20views&color=F59E0B&style=flat-square" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/Princeoye456?label=Followers&style=flat-square&color=F59E0B&labelColor=0B0F19" alt="Followers" />
+<img src="https://img.shields.io/github/stars/Princeoye456?label=Stars&style=flat-square&color=F59E0B&labelColor=0B0F19" alt="Stars" />
 
 </div>
 
@@ -113,6 +115,32 @@ A focused landing page for a 30-day English speaking course, with pricing plans,
 | **Live** | [View demo](https://princeoye456.github.io/My-first-repoatery/demo-landing-page/) |
 
 </details>
+
+## `> cat experience.log`
+
+**2026 — Present · Freelance Website Designer & Developer · Shadow**
+- Built and published a professional portfolio website on GitHub Pages
+- Designed 3 live demo websites: small business, premium online store and landing page
+- Researched Pakistan and international market prices and launched starter packages
+- Building a freelancing practice for Pakistan and international clients
+
+`HTML` `CSS` `JavaScript` `GitHub` `GitHub Pages` `Responsive Design`
+
+## `> cat education.txt`
+
+<div align="center">
+
+![Self-taught](https://img.shields.io/badge/Self--taught%20Developer-Learning%20in%20Public-F59E0B?style=for-the-badge&labelColor=0B0F19)
+
+</div>
+
+## `> ls /coding-profiles`
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Princeoye456-F59E0B?style=for-the-badge&logo=github&logoColor=111827&labelColor=0B0F19)](https://github.com/Princeoye456)
+
+</div>
 
 ## `> cat achievements.md`
 
