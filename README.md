@@ -1,5 +1,11 @@
 <div align="center">
 
+![Shadow — Website Designer and Developer](./assets/hero.svg?v=1)
+
+</div>
+
+<div align="center">
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=shark&color=0B0F19&fontColor=F59E0B&text=%3E_%20SHADOW&fontSize=42&desc=Website%20Designer%20%26%20Developer&descColor=FBBF24&animation=fadeIn" alt="Shadow banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&color=F59E0B&center=true&vCenter=true&width=820&lines=%24+whoami+%E2%86%92+Shadow+%7C+Website+Designer+%26+Developer;%24+skills+%E2%86%92+HTML+%7C+CSS+%7C+JavaScript+%7C+GitHub;%24+cat+open-to.txt+%E2%86%92+Website+projects+%7C+Pakistan+%26+International" alt="Typing intro" />
@@ -32,11 +38,23 @@ CLIENTS  =  Pakistan & International
 OPEN_TO  =  Website projects and freelance work
 ```
 
+<div align="center">
+
+![About Shadow](./assets/about-life.svg?v=1)
+
+</div>
+
 ## `> ls /tech-stack`
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark" alt="Tech stack" />
+
+</div>
+
+<div align="center">
+
+![Tech stack](./assets/stack.svg?v=1)
 
 </div>
 
@@ -142,6 +160,12 @@ A focused landing page for a 30-day English speaking course, with pricing plans,
 
 </div>
 
+<div align="center">
+
+![Shadow ID card](./assets/id-dashboard.svg?v=1)
+
+</div>
+
 ## `> cat achievements.md`
 
 <div align="center">
@@ -206,6 +230,16 @@ open_to:
 ```
 
 ## `> ./connect`
+
+<div align="center">
+
+![Connect with Shadow](./assets/connect.svg?v=1)
+
+</div>
+
+**GitHub:** https://github.com/Princeoye456  
+**Portfolio:** https://princeoye456.github.io/My-first-repoatery/
+
 
 <div align="center">
 
